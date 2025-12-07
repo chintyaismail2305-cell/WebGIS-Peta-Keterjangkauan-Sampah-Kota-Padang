@@ -1,14 +1,14 @@
 var wms_layers = [];
 
 
-        var lyr_DarkMatter_0 = new ol.layer.Tile({
-            'title': 'Dark Matter',
+        var lyr_GoogleSatellite_0 = new ol.layer.Tile({
+            'title': 'Google Satellite',
             'opacity': 1.000000,
             
             
             source: new ol.source.XYZ({
-            attributions: '&nbsp;&middot; <a href="https://cartodb.com/basemaps/">Map tiles by CartoDB, under CC BY 3.0. Data by OpenStreetMap, under ODbL.</a>',
-                url: 'https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png'
+            attributions: '&nbsp;&middot; <a href="https://www.google.at/permissions/geoguidelines/attr-guide.html">Map data ©2015 Google</a>',
+                url: 'https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}'
             })
         });
 var format_Administrasi_Padang_1 = new ol.format.GeoJSON();
@@ -112,8 +112,8 @@ var lyr_TPS_Jenis_4_6 = new ol.layer.Vector({
     <img src="styles/legend/TPS_Jenis_4_6_1.png" /> TERSEDIA JAM 16:00 - 05:00 WIB<br />\
     <img src="styles/legend/TPS_Jenis_4_6_2.png" /> WAJIB RETRIBUSI<br />' });
 
-lyr_DarkMatter_0.setVisible(true);lyr_Administrasi_Padang_1.setVisible(true);lyr_Kerterjangkauan_2.setVisible(true);lyr_BufferSpatialJoin_3.setVisible(true);lyr_Jaringan_Jalan_4.setVisible(true);lyr_Total_TPS_Estimasi_5.setVisible(true);lyr_TPS_Jenis_4_6.setVisible(true);
-var layersList = [lyr_DarkMatter_0,lyr_Administrasi_Padang_1,lyr_Kerterjangkauan_2,lyr_BufferSpatialJoin_3,lyr_Jaringan_Jalan_4,lyr_Total_TPS_Estimasi_5,lyr_TPS_Jenis_4_6];
+lyr_GoogleSatellite_0.setVisible(true);lyr_Administrasi_Padang_1.setVisible(true);lyr_Kerterjangkauan_2.setVisible(true);lyr_BufferSpatialJoin_3.setVisible(true);lyr_Jaringan_Jalan_4.setVisible(true);lyr_Total_TPS_Estimasi_5.setVisible(true);lyr_TPS_Jenis_4_6.setVisible(true);
+var layersList = [lyr_GoogleSatellite_0,lyr_Administrasi_Padang_1,lyr_Kerterjangkauan_2,lyr_BufferSpatialJoin_3,lyr_Jaringan_Jalan_4,lyr_Total_TPS_Estimasi_5,lyr_TPS_Jenis_4_6];
 lyr_Administrasi_Padang_1.set('fieldAliases', {'OBJECTID': 'OBJECTID', 'KDPPUM': 'KDPPUM', 'NAMOBJ': 'NAMOBJ', 'REMARK': 'REMARK', 'KDPBPS': 'KDPBPS', 'FCODE': 'FCODE', 'LUASWH': 'LUASWH', 'UUPP': 'UUPP', 'SRS_ID': 'SRS_ID', 'LCODE': 'LCODE', 'METADATA': 'METADATA', 'KDEBPS': 'KDEBPS', 'KDEPUM': 'KDEPUM', 'KDCBPS': 'KDCBPS', 'KDCPUM': 'KDCPUM', 'KDBBPS': 'KDBBPS', 'KDBPUM': 'KDBPUM', 'WADMKD': 'WADMKD', 'WIADKD': 'WIADKD', 'WADMKC': 'WADMKC', 'WIADKC': 'WIADKC', 'WADMKK': 'WADMKK', 'WIADKK': 'WIADKK', 'WADMPR': 'WADMPR', 'WIADPR': 'WIADPR', 'TIPADM': 'TIPADM', 'SHAPE_Leng': 'SHAPE_Leng', 'Shape_Le_1': 'Shape_Le_1', 'Shape_Area': 'Shape_Area', });
 lyr_Kerterjangkauan_2.set('fieldAliases', {'OBJECTID_1': 'OBJECTID_1', 'Join_Count': 'Join_Count', 'TARGET_FID': 'TARGET_FID', 'OBJECTID': 'OBJECTID', 'NAMOBJ': 'NAMOBJ', 'FCODE': 'FCODE', 'REMARK': 'REMARK', 'SRS_ID': 'SRS_ID', 'LCODE': 'LCODE', 'METADATA': 'METADATA', 'SHAPE_Leng': 'SHAPE_Leng', 'Shape_Le_1': 'Shape_Le_1', 'OBJECTID_2': 'OBJECTID_2', 'Join_Cou_1': 'Join_Cou_1', 'TARGET_F_1': 'TARGET_F_1', 'OBJECTID_3': 'OBJECTID_3', 'Name': 'Name', 'LATTITUDE': 'LATTITUDE', 'LONGITUDE': 'LONGITUDE', 'KECAMATAN': 'KECAMATAN', 'NO': 'NO', 'TITIK_PENE': 'TITIK_PENE', 'JUMLAH_KON': 'JUMLAH_KON', 'KETERANGAN': 'KETERANGAN', 'STATUS': 'STATUS', 'JUMLAH_K_1': 'JUMLAH_K_1', 'TITIK_PE_1': 'TITIK_PE_1', 'BUFF_DIST': 'BUFF_DIST', 'ORIG_FID': 'ORIG_FID', 'Shape_Le_2': 'Shape_Le_2', 'OBJECTID_4': 'OBJECTID_4', 'NAMOBJ_1': 'NAMOBJ_1', 'FCODE_1': 'FCODE_1', 'REMARK_1': 'REMARK_1', 'SRS_ID_1': 'SRS_ID_1', 'LCODE_1': 'LCODE_1', 'METADATA_1': 'METADATA_1', 'SHAPE_Le_3': 'SHAPE_Le_3', 'Shape_Le_4': 'Shape_Le_4', 'Shape_Area': 'Shape_Area', 'Luas': 'Luas', 'Total_Est': 'Total_Est', 'Shape_Le_5': 'Shape_Le_5', 'Shape_Ar_1': 'Shape_Ar_1', 'Shape_Le_6': 'Shape_Le_6', 'Shape_Ar_2': 'Shape_Ar_2', 'Keterjangk': 'Keterjangkauan', });
 lyr_BufferSpatialJoin_3.set('fieldAliases', {'OBJECTID_1': 'OBJECTID_1', 'Join_Count': 'Join_Count', 'TARGET_FID': 'TARGET_FID', 'OBJECTID': 'OBJECTID', 'Name': 'Nama TPS', 'LATTITUDE': 'Lattitude', 'LONGITUDE': 'Longitude', 'KECAMATAN': 'Kecamatan', 'NO': 'NO', 'TITIK_PENE': 'Titik Penempatan Kontainer', 'JUMLAH_KON': 'Jumlah Kontainer', 'KETERANGAN': 'KETERANGAN', 'STATUS': 'Status', 'JUMLAH_K_1': 'JUMLAH_K_1', 'TITIK_PE_1': 'TITIK_PE_1', 'BUFF_DIST': 'Jarak Keterjangkauan', 'ORIG_FID': 'ORIG_FID', 'Shape_Leng': 'Shape_Leng', 'OBJECTID_2': 'OBJECTID_2', 'NAMOBJ': 'NAMOBJ', 'FCODE': 'FCODE', 'REMARK': 'REMARK', 'SRS_ID': 'SRS_ID', 'LCODE': 'LCODE', 'METADATA': 'METADATA', 'SHAPE_Le_1': 'SHAPE_Le_1', 'Shape_Le_2': 'Shape_Le_2', 'Shape_Area': 'Shape_Area', 'Luas': 'Luas', 'Total_Est': 'Total Estimasi Populasi yang Terlayani', 'Shape_Le_3': 'Shape_Le_3', 'Shape_Ar_1': 'Shape_Ar_1', });
